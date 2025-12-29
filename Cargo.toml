@@ -1,0 +1,10 @@
+[package]
+edition = "2024"
+name = "sigpipe-default"
+version = "0.1.0"
+description = "Makes the Rust standard library keep `SIGPIPE` as `SIG_DFL`"
+homepage = "https://github.com/Enselic/sigpipe-default"
+documentation = "https://docs.rs/sigpipe-default"
+readme = "README.md"
+license = "MIT"
+repository = "https://github.com/Enselic/sigpipe-default"
