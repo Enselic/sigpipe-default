@@ -33,6 +33,19 @@ $ ./main | head
 hello world
 ```
 
+### Audit the Code
+
+This crate is tiny and easily audited with the following command [^1]:
+
+```sh
+curl -H "User-Agent: $USER at $HOST" \
+     -L https://crates.io/api/v1/crates/broken-pipe-kills/0.2.0/download |
+tar --extract --gzip --to-stdout |
+less
+```
+
+[^1]: Please also see [crates.io Data Access Policy](https://crates.io/data-access).
+
 ## When Can I Use It?
 
 Follow [Tracking Issue for Externally Implementable Item `#[std::io::on_broken_pipe]` #150588](https://github.com/rust-lang/rust/issues/150588) for updates.
