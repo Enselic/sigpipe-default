@@ -25,7 +25,7 @@ Add the following to your `Cargo.toml` to set `SIGPIPE` to `SIG_DFL` instead so 
 
 ```toml
 [dependencies]
-broken-pipe-kills = "0.1.0"
+broken-pipe-kills = "0.2.0"
 ```
 
 ```console
